@@ -7709,23 +7709,6 @@ embeds into
 \]
 \end{example}
 
-\begin{proof}[Proof that flat $\Rightarrow$ torsion-free over $\mathbb{Z}$]
-Consider the short exact sequence
-\[
-0\to \mathbb{Z} \xrightarrow{\cdot n} \mathbb{Z} \to \mathbb{Z}/n\mathbb{Z} \to 0.
-\]
-If $M$ is flat, then tensoring yields
-\[
-0\to M\otimes_\mathbb{Z} \mathbb{Z} \xrightarrow{1\otimes(\cdot n)} M\otimes_\mathbb{Z} \mathbb{Z}
-\to M\otimes_\mathbb{Z} \mathbb{Z}/n\mathbb{Z} \to 0.
-\]
-Under the canonical identification $M\otimes_\mathbb{Z}\mathbb{Z}\cong M$, this becomes
-\[
-0\to M \xrightarrow{\cdot n} M \to M\otimes_\mathbb{Z} \mathbb{Z}/n\mathbb{Z} \to 0.
-\]
-Thus multiplication by $n$ is injective for every $n\neq 0$, so $M$ has no $n$-torsion for any $n\neq 0$. Hence $M$ is torsion-free.
-\end{proof}
-
 
 \subsection{Flat Modules} 
 
@@ -7872,7 +7855,23 @@ For example, $\mathbb{Q}$ is flat as a $\mathbb{Z}$-module, though not projectiv
 Note: Over a PID, a module is projective iff it is free.
 \end{proposition}
 
-\section{References}
+
+\begin{proof}[Proof that flat $\Rightarrow$ torsion-free over $\mathbb{Z}$]
+Consider the short exact sequence
+\[
+0\to \mathbb{Z} \xrightarrow{\cdot n} \mathbb{Z} \to \mathbb{Z}/n\mathbb{Z} \to 0.
+\]
+If $M$ is flat, then tensoring yields
+\[
+0\to M\otimes_\mathbb{Z} \mathbb{Z} \xrightarrow{1\otimes(\cdot n)} M\otimes_\mathbb{Z} \mathbb{Z}
+\to M\otimes_\mathbb{Z} \mathbb{Z}/n\mathbb{Z} \to 0.
+\]
+Under the canonical identification $M\otimes_\mathbb{Z}\mathbb{Z}\cong M$, this becomes
+\[
+0\to M \xrightarrow{\cdot n} M \to M\otimes_\mathbb{Z} \mathbb{Z}/n\mathbb{Z} \to 0.
+\]
+Thus multiplication by $n$ is injective for every $n\neq 0$, so $M$ has no $n$-torsion for any $n\neq 0$. Hence $M$ is torsion-free.
+\end{proof}
 
 \begin{thebibliography}{9}
 
